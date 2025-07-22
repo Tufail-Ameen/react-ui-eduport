@@ -1,25 +1,37 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react'
+import 'bootstrap/dist/css/bootstrap.min.css';
+import 'bootstrap/dist/js/bootstrap';
+import "./App.css";
+import NavBar from './Components/NavBar';
+import LimitLss from './Components/LimitLess';
+import WebDesign from './Components/WebDesign';
+import Instructor from './Components/Instructor.js';
+import Trending from './Components/Trending';
+import ValuableFeedback from './Components/ValuableFeedback';
+import Footer from './Components/Footer';
+import Development from './Components/Development';
+import Graphicdesign from './Graphicdesign';
+import Marketing from './Marketing';
+import Finance from './Finance';
 
-function App() {
+
+
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
-}
+    <>
+      <NavBar />
+      <LimitLss />
 
-export default App;
+      {/* <WebDesign></WebDesign>
+      <Development></Development>
+      <Graphicdesign></Graphicdesign>
+      <Marketing></Marketing>
+      <Finance></Finance> */}
+
+      <Instructor></Instructor>
+      <Trending></Trending>
+      <ValuableFeedback></ValuableFeedback>
+      <Footer></Footer>
+    </>
+  )
+}

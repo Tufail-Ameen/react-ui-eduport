@@ -1,38 +1,281 @@
-.App {
-  text-align: center;
+.navbarimage {
+  width: 150px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.categorysetting {
+  background-color: #066ac91a;
+  border-radius: 8px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.categoryColor {
+  color: #066ac9;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.searchimahesetting {
+  width: 40px;
+  height: 40px;
+}
+
+.searchimahesetting4 {
+  width: 80px;
+  height: 80px;
+}
+
+.searchimg {
+  border-radius: 40px;
+}
+
+.searchBorder {
+  border: 1px solid #747579;
+  border-radius: 5px;
+}
+
+.Limitlessheading {
+  font-size: 50px;
+  font-weight: 700;
+}
+
+.Limitlesspara {
+  font-size: 18px;
+  color: #747579;
+}
+
+.greycolor {
+  color: #747579;
+}
+
+.getstarted {
+  color: #d6293e;
+  font-weight: 600;
+  background-color: rgba(214, 41, 62, 0.1);
+  font-size: 17px;
+  padding: 12px;
+}
+
+.getstarted:hover {
+  background-color: #d6293e;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.megamenu {
+  font-weight: 600;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.megamenu:hover {
+  color: #066ac9;
+}
+
+.categorysetting .nav-link.dropdown-toggle::after {
+  display: none;
+}
+
+.limitLess {
+  /* background-color: #066ac9; */
+  /* border-radius: 50%; */
+  /* background-image: url(../public/blob\ \(1\).svg); */
+  /* background-repeat: no-repeat; */
+  /* background-position: center; */
+  /* background-size: cover; */
+}
+
+.limitLess {
+  position: relative;
+}
+
+.blobparent {
+  height: 400px;
+  width: 400px;
+}
+
+.blobblue {
+  position: absolute;
+  top: 0px;
+  right: 3px;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.imageparent {
+  height: 240px;
+  width: 240px;
+}
+
+.boy-image {
+  position: relative;
+  top: -280px;
+  right: -150px;
+  z-index: 2;
+}
+
+.playBtn {
+  background-color: #066ac91a;
+  border-radius: 40px;
+  padding: 5px;
+  width: 55px;
+}
+
+.serviceBox {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 0px 90px 0px 90px;
+}
+.serviceBox div {
+  flex-grow: 2;
+  border-radius: 10px;
+}
+
+.servicepartheading {
+  font-weight: bold;
+}
+
+.servicepartpara {
+  font-weight: 600;
+}
+
+.HeadingPopular {
+  font-weight: bold;
+}
+
+.paraPopular {
+  font-size: 14px;
+  color: #747579;
+  font-weight: 600;
+  justify-content: space-around;
+}
+
+.teaching {
+  color: #f7c32e;
+}
+
+.teaching:hover {
+  background-color: #f7c32e;
+  color: black;
+}
+
+.skills {
+  color: #066ac9;
+}
+
+.finish::after {
+  display: none;
+}
+
+ul.navbar-nav li.nav-item.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.maga_menu {
+  position: unset;
+}
+
+.maga_menu .dropdown-menu {
+  position: absolute;
+  z-index: 2;
+  left: 2vw;
+  width: 95vw;
+  height: 145vh;
+}
+
+.video-overlay {
+  z-index: 10;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.video-overlay iframe {
+  width: 80%;
+  height: 80%;
+}
+
+.close-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: #fff;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 40px;
+  background-color: grey;
+}
+
+.licolor:hover {
+  color: #066ac9;
+  background-color: #066ac91a;
+  border-radius: 5px;
+}
+
+.licolor span:hover {
+  color: #066ac9 !important;
+  background-color: none !important;
+}
+
+.licolor span .dropdown-item:is(:focus, :hover) {
+  background-color: #066bc900 !important;
+  color: #066ac9 !important;
+}
+
+.licolor .dropdown-item:is(:focus, :hover) {
+  background-color: #066bc900 !important;
+  color: #066ac9 !important;
+}
+
+.licolor:is(:focus, :hover) div {
+  background-color: #066bc900 !important;
+  color: #066ac9 !important;
+}
+
+.signOut:hover {
+  color: red;
+  background-color: rgba(214, 41, 62, 0.1) !important;
+  border-radius: 5px;
+}
+
+.signOut:is(:focus, :hover) div {
+  background-color: #066bc900 !important;
+  color: red !important;
+}
+
+.darkAuto {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.listside {
+  position: absolute;
+  left: 225px;
+  top: 20px;
+  width: 250px;
+  background-color: white;
+  list-style: none;
+}
+
+.listsidepages {
+  position: absolute;
+  left: 218px;
+  top: 20px;
+  width: 250px;
+  background-color: white;
+  list-style: none;
+}
+
+.listsideAccounts {
+  position: absolute;
+  left: 204px;
+  top: 20px;
+  width: 250px;
+  background-color: white;
+  list-style: none;
 }
